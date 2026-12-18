@@ -1,0 +1,16 @@
+version = 1
+
+[[menus]]
+id = "open-images"
+label = "Open images in Rustext Viewer"
+contexts = ["file"]
+extensions = ["png", "jpg", "jpeg", "webp"]
+min_selection = 1
+max_selection = 10
+action = { type = "command", program = "rustext-viewer.exe", args = ["{{selected}}"] }
+
+[[menus]]
+id = "open-terminal-here"
+label = "Open terminal here"
+contexts = ["directory"]
+action = { type = "command", program = "wt.exe", args = ["-d", "{{selected}}"] }
